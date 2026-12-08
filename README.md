@@ -21,8 +21,13 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0039-combination-sum) |
+| [2256-minimum-average-difference](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2256-minimum-average-difference) |
 ## Backtracking
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0039-combination-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
