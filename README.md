@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -13,6 +14,7 @@
 |  |
 | ------- |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -30,4 +32,16 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2256-minimum-average-difference) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
