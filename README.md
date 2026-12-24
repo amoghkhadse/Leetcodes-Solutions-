@@ -52,4 +52,12 @@
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2262-total-appeal-of-a-string) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
