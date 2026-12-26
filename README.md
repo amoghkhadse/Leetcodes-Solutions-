@@ -25,6 +25,7 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0039-combination-sum) |
+| [0322-coin-change](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0322-coin-change) |
 | [2256-minimum-average-difference](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2256-minimum-average-difference) |
 | [3842-toggle-light-bulbs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
@@ -54,6 +55,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0322-coin-change) |
 | [2262-total-appeal-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
@@ -67,4 +69,16 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3842-toggle-light-bulbs) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
