@@ -8,6 +8,7 @@
 | [2062-count-vowel-substrings-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -64,6 +65,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -72,6 +74,7 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3894-traffic-signal-color) |
 ## Breadth-First Search
 |  |
 | ------- |
