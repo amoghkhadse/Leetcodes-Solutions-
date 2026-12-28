@@ -30,6 +30,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2256-minimum-average-difference](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2256-minimum-average-difference) |
 | [3842-toggle-light-bulbs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
 |  |
 | ------- |
@@ -38,6 +39,7 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
