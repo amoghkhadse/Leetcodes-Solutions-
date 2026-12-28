@@ -28,6 +28,7 @@
 | [0039-combination-sum](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0039-combination-sum) |
 | [0322-coin-change](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0414-third-maximum-number) |
 | [2256-minimum-average-difference](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2256-minimum-average-difference) |
 | [3842-toggle-light-bulbs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -52,6 +53,7 @@
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0414-third-maximum-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3842-toggle-light-bulbs) |
 ## Counting
