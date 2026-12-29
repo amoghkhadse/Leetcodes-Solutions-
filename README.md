@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0039-combination-sum) |
+| [0119-pascals-triangle-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0119-pascals-triangle-ii) |
 | [0322-coin-change](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0414-third-maximum-number) |
@@ -63,6 +64,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0119-pascals-triangle-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0119-pascals-triangle-ii) |
 | [0322-coin-change](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0322-coin-change) |
 | [2262-total-appeal-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2262-total-appeal-of-a-string) |
 ## Math
