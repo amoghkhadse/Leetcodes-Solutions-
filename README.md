@@ -8,6 +8,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2262-total-appeal-of-a-string) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3894-traffic-signal-color) |
 ## Stack
@@ -34,6 +35,7 @@
 | [0804-unique-morse-code-words](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0804-unique-morse-code-words) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [2256-minimum-average-difference](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2256-minimum-average-difference) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3842-toggle-light-bulbs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
@@ -52,6 +54,7 @@
 | [0804-unique-morse-code-words](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0804-unique-morse-code-words) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2262-total-appeal-of-a-string) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -83,6 +86,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3842-toggle-light-bulbs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3894-traffic-signal-color) |
 ## Breadth-First Search
