@@ -32,6 +32,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0414-third-maximum-number) |
 | [0804-unique-morse-code-words](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0804-unique-morse-code-words) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [2256-minimum-average-difference](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2256-minimum-average-difference) |
 | [3842-toggle-light-bulbs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
