@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [0168-excel-sheet-column-title](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0168-excel-sheet-column-title) |
 | [0804-unique-morse-code-words](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0804-unique-morse-code-words) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2062-count-vowel-substrings-of-a-string) |
@@ -77,6 +78,7 @@
 ## Math
 |  |
 | ------- |
+| [0168-excel-sheet-column-title](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0168-excel-sheet-column-title) |
 | [0319-bulb-switcher](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0319-bulb-switcher) |
 | [3894-traffic-signal-color](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
