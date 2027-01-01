@@ -74,12 +74,14 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0119-pascals-triangle-ii) |
 | [0322-coin-change](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0322-coin-change) |
 | [2262-total-appeal-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0168-excel-sheet-column-title) |
 | [0319-bulb-switcher](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0319-bulb-switcher) |
 | [3894-traffic-signal-color](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3894-traffic-signal-color) |
@@ -113,4 +115,8 @@
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0350-intersection-of-two-arrays-ii) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
