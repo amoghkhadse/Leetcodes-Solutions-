@@ -53,6 +53,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0202-happy-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0804-unique-morse-code-words](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0804-unique-morse-code-words) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2062-count-vowel-substrings-of-a-string) |
@@ -83,6 +84,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0168-excel-sheet-column-title) |
+| [0202-happy-number](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0202-happy-number) |
 | [0319-bulb-switcher](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0319-bulb-switcher) |
 | [3894-traffic-signal-color](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
@@ -110,6 +112,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0202-happy-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Binary Search
 |  |
@@ -119,4 +122,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0070-climbing-stairs) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
