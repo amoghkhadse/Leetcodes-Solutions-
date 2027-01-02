@@ -8,6 +8,7 @@
 | [0804-unique-morse-code-words](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0806-number-of-lines-to-write-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2262-total-appeal-of-a-string) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2744-find-maximum-number-of-string-pairs) |
@@ -56,6 +57,7 @@
 | [0202-happy-number](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0202-happy-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0804-unique-morse-code-words](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0804-unique-morse-code-words) |
+| [1796-second-largest-digit-in-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2262-total-appeal-of-a-string) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2744-find-maximum-number-of-string-pairs) |
