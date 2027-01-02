@@ -10,6 +10,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2062-count-vowel-substrings-of-a-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2262-total-appeal-of-a-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2262-total-appeal-of-a-string) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -22,6 +23,7 @@
 |  |
 | ------- |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bracket Sequences
 |  |
@@ -128,4 +130,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/0202-happy-number) |
+## Enumeration
+|  |
+| ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/amoghkhadse/Leetcodes-Solutions-/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 <!---LeetCode Topics End-->
